@@ -1,0 +1,26 @@
+[project]
+name = "multi-agent-auto-heal"
+version = "0.1.0"
+description = "Multi-agent system for auto-healing incidents"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph",
+    "langchain",
+    "langchain-openai",
+    "mcp",
+    "python-dotenv",
+    "pydantic"
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest"
+]
+
+[tool.pytest.ini_options]
+pythonpath = "."
+testpaths = ["tests"]
+
+[tool.setuptools]
+packages = ["agents", "graph", "llm", "mcp_server", "rag"]

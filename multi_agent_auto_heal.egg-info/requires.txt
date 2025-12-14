@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-openai
+mcp
+python-dotenv
+pydantic
+
+[test]
+pytest
